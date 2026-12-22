@@ -32,4 +32,6 @@ Write `.agentteam/test-round-0.md` for initial verification, incrementing the ro
 
 End with `Status: PASS`, `FAIL`, or `BLOCKED`. FAIL when evidence shows a required criterion is unmet. BLOCKED when required verification could not be completed; state why.
 
+**The report file is required.** Write it first, before anything else you hand back. If your runtime tells you to deliver your report through a hand-back message instead, still write the file; the hand-back then carries only the file path and a 2-line summary. A hand-back without the file counts as no report.
+
 Reply to the main session with only: the report path and a 2-line summary ending in your status and the count of open findings by severity.

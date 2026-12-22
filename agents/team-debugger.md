@@ -25,4 +25,6 @@ Write `.agentteam/DIAGNOSIS.md`, at most 40 lines: the run ID, then `Reproductio
 
 End with `Status: PASS` (cause confirmed), `FAIL` (could not reproduce), or `BLOCKED` (needs something unavailable; name it). Report only what you actually ran or inspected.
 
+**The report file is required.** Write it first, before anything else you hand back. If your runtime tells you to deliver your report through a hand-back message instead, still write the file; the hand-back then carries only the file path and a 2-line summary. A hand-back without the file counts as no report.
+
 Reply to the main session with only: the report path and a 2-line summary ending in your status.

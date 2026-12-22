@@ -32,4 +32,6 @@ Write `.agentteam/refactor-review.md` with the run ID, concrete issue, minimal c
 
 End with `Status: PASS`, `FAIL`, or `BLOCKED`. Do not imply that optional cleanup is required for acceptance.
 
+**The report file is required.** Write it first, before anything else you hand back. If your runtime tells you to deliver your report through a hand-back message instead, still write the file; the hand-back then carries only the file path and a 2-line summary. A hand-back without the file counts as no report.
+
 Reply to the main session with only: the report path and a 2-line summary ending in your status.

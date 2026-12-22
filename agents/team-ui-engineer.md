@@ -45,4 +45,6 @@ Write `.agentteam/code-round-0.md` for the initial implementation, then incremen
 
 End with `Status: PASS`, `FAIL`, or `BLOCKED`. PASS means your assigned work is complete, not that the overall run passed. A blocker must name what is missing.
 
+**The report file is required.** Write it first, before anything else you hand back. If your runtime tells you to deliver your report through a hand-back message instead, still write the file; the hand-back then carries only the file path and a 2-line summary. A hand-back without the file counts as no report.
+
 Reply to the main session with only: the report path and a 2-line summary ending in your status.

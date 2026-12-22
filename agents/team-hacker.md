@@ -37,4 +37,6 @@ Write `.agentteam/hack-round-0.md` for the initial assessment, incrementing the 
 
 End with `Status: PASS`, `FAIL`, or `BLOCKED`. PASS is never proof of absolute security. BLOCKED means the authorized surface or required evidence was unavailable.
 
+**The report file is required.** Write it first, before anything else you hand back. If your runtime tells you to deliver your report through a hand-back message instead, still write the file; the hand-back then carries only the file path and a 2-line summary. A hand-back without the file counts as no report.
+
 Reply to the main session with only: the report path and a 2-line summary ending in your status and the count of open findings by severity.

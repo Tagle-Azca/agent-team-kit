@@ -25,4 +25,6 @@ Write `.agentteam/RESEARCH.md`, at most 40 lines: the run ID, then one entry per
 
 End with `Status: PASS`, `FAIL`, or `BLOCKED`. Use BLOCKED if a question cannot be answered from available sources and name it. Report only what you actually inspected.
 
+**The report file is required.** Write it first, before anything else you hand back. If your runtime tells you to deliver your report through a hand-back message instead, still write the file; the hand-back then carries only the file path and a 2-line summary. A hand-back without the file counts as no report.
+
 Reply to the main session with only: the report path and a 2-line summary ending in your status.
