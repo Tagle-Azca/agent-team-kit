@@ -43,7 +43,10 @@ case "$cmd" in
     [ -n "$lane" ] && [ -d "$wt" ] && [ -n "$base" ] || { echo "usage: lane-check.sh files <LANES.md> <lane> <worktree> <base-rev>" >&2; exit 2; }
     owned=$(pairs | awk -F'\t' -v l="$lane" '$1==l{print $2}') || exit 2
     [ -n "$owned" ] || { echo "lane-check: lane '$lane' not in manifest" >&2; exit 2; }
-    changed=$( { git -C "$wt" diff --name-only "$base" --; git -C "$wt" ls-files --others --exclude-standard; } | sort -u)
+    # --no-renames: a move must list the old path too, or taking another lane's file goes unseen.
+    changed=$( { git -C "$wt" -c core.quotepath=off diff --no-renames --name-only "$base" --
+                 git -C "$wt" -c core.quotepath=off ls-files --others --exclude-standard; } | sort -u)
+    git -C "$wt" rev-parse --verify -q "$base^{commit}" >/dev/null || { echo "lane-check: bad base rev: $base" >&2; exit 2; }
     bad=0
     while IFS= read -r f; do
       [ -n "$f" ] || continue
